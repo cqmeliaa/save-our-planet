@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Earth Day Topics - Save Our Planet</title>
+<style>
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: #f6fbf8;
+    color: #203224;
+    margin: 0;
+    padding: 0;
+}
+.container { max-width: 900px; margin: 0 auto; padding: 20px; }
+header { background: #2E8B57; color: white; padding: 20px; text-align: center; }
+header h1 { margin: 0; }
+a.topic-link { color: #2E8B57; text-decoration: none; font-weight: bold; cursor: pointer; }
+a.topic-link:hover { text-decoration: underline; }
+
+/* Tab content */
+.tab-content { display: none; background: white; padding: 15px; border-left: 6px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); margin-top: 15px; line-height: 1.6; }
+.tab-content.active { display: block; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Earth Day Topics</h1>
+</header>
+
+<div class="container">
+    <h2>Click a Topic to Learn More</h2>
+    <ul>
+        <li><a class="topic-link" data-tab="history">History of Earth Day</a></li>
+    </ul>
+
+    <div id="history" class="tab-content">
+        <h3>History of Earth Day</h3>
+        <p>
+        Earth Day began on April 22, 1970, as a U.S. environmental awareness event, inspired by Senator Gaylord Nelson and organized by Denis Hayes, to address issues like pollution from events like the Santa Barbara oil spill. It grew into a global phenomenon by 1990, with over 200 million people in 141 countries participating, and is now the world's largest secular observance, bringing together over a billion people annually in over 190 countries to advocate for environmental protection.
+        </p>
+    </div>
+</div>
+
+<script>
+// Simple tab toggle
+const link = document.querySelector('.topic-link');
+const tab = document.getElementById('history');
+
+link.addEventListener('click', () => {
+    tab.classList.toggle('active');
+});
+</script>
+
+</body>
+</html>

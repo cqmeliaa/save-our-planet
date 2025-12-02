@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quick Tips - Save Our Planet</title>
+<style>
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: #f6fbf8;
+    color: #203224;
+    margin: 0;
+    padding: 0;
+}
+.container { max-width: 900px; margin: 0 auto; padding: 20px; }
+header { background: #2E8B57; color: white; padding: 20px; text-align: center; }
+header h1 { margin: 0; }
+a.topic-link { color: #2E8B57; text-decoration: none; font-weight: bold; cursor: pointer; }
+a.topic-link:hover { text-decoration: underline; }
+
+/* Tab content */
+.tab-content { display: none; background: white; padding: 15px; border-left: 6px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); margin-top: 15px; line-height: 1.6; }
+.tab-content.active { display: block; }
+h3 { color: #2E8B57; margin-bottom: 10px; }
+p, ul, li { margin-bottom: 10px; }
+ul { padding-left: 20px; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Quick Tips to Help the Planet</h1>
+</header>
+
+<div class="container">
+    <h2>Click to View Quick Tips</h2>
+    <ul>
+        <li><a class="topic-link" data-tab="quicktips">♻️ Daily Eco-Friendly Actions</a></li>
+    </ul>
+
+    <div id="quicktips" class="tab-content">
+        <h3>♻️ Quick Tips to Help the Planet Every Day</h3>
+        <p>You don’t have to be a superhero to make a difference — small changes add up! Try these simple, actionable ways to protect the environment:</p>
+
+        <h3>1. Reduce Waste 🛍️</h3>
+        <ul>
+            <li>Bring your own shopping bags, containers, and bottles — skip single-use plastics.</li>
+            <li>Say no to straws, cutlery, and other disposable items.</li>
+            <li>Compost your food scraps and yard waste to give back to the soil.</li>
+            <li>Reuse, repurpose, or donate things instead of tossing them.</li>
+            <li>Buy in bulk whenever you can to cut down on packaging.</li>
+        </ul>
+
+        <h3>2. Conserve Energy 💡</h3>
+        <ul>
+            <li>Turn off lights and electronics when you’re not using them.</li>
+            <li>Choose energy-efficient appliances and LED bulbs.</li>
+            <li>Unplug chargers and devices — even when they’re “off,” they can still use energy.</li>
+            <li>Make the most of daylight instead of flipping the switch.</li>
+            <li>Adjust your thermostat smartly to save heating and cooling energy.</li>
+        </ul>
+
+        <h3>3. Choose Eco-Friendly Products 🌱</h3>
+        <ul>
+            <li>Pick biodegradable or refillable cleaning products.</li>
+            <li>Support brands that use sustainable or recycled packaging.</li>
+            <li>Wear clothes made from natural or recycled materials.</li>
+            <li>Swap to eco-friendly personal care items like bamboo toothbrushes.</li>
+            <li>Eat a bit less meat and try local, organic food whenever possible.</li>
+        </ul>
+
+        <p>Remember: Every small choice counts. Do one thing today — and you might inspire someone else to do the same tomorrow!</p>
+    </div>
+</div>
+
+<script>
+// Tab toggle functionality
+const link = document.querySelector('.topic-link');
+const tab = document.getElementById('quicktips');
+
+link.addEventListener('click', () => {
+    tab.classList.toggle('active');
+});
+</script>
+
+</body>
+</html>
+</body>
+</html>

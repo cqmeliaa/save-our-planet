@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Project Spotlight - Save Our Planet</title>
+<style>
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: #f6fbf8;
+    color: #203224;
+    margin: 0;
+    padding: 0;
+}
+.container { max-width: 900px; margin: 0 auto; padding: 20px; }
+header { background: #2E8B57; color: white; padding: 20px; text-align: center; }
+header h1 { margin: 0; }
+a.topic-link { color: #2E8B57; text-decoration: none; font-weight: bold; cursor: pointer; }
+a.topic-link:hover { text-decoration: underline; }
+
+/* Tab content */
+.tab-content { display: none; background: white; padding: 15px; border-left: 6px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); margin-top: 15px; line-height: 1.6; }
+.tab-content.active { display: block; }
+h3 { color: #2E8B57; margin-bottom: 10px; }
+p, ul, li { margin-bottom: 10px; }
+ul { padding-left: 20px; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Student Project Spotlight</h1>
+</header>
+
+<div class="container">
+    <h2>Click to Learn About the EcoCampus Green Initiative</h2>
+    <ul>
+        <li><a class="topic-link" data-tab="studentproject">🎓 EcoCampus Green Initiative, Universiti Malaya</a></li>
+    </ul>
+
+    <div id="studentproject" class="tab-content">
+        <h3>🎓 Student Project Spotlight – EcoCampus Green Initiative, Universiti Malaya</h3>
+        <p>At Universiti Malaya (UM), students are proving that small actions can make a big difference. Their EcoCampus Green Initiative is all about creating a more sustainable campus and inspiring others to do the same.</p>
+
+        <h3>What They Did 🌱</h3>
+        <ul>
+            <li><strong>Waste Reduction:</strong> Organized recycling drives, promoted reusable containers, and set up composting stations for food waste.</li>
+            <li><strong>Energy Conservation:</strong> Encouraged everyone to turn off unused lights and save electricity wherever possible.</li>
+            <li><strong>Green Awareness:</strong> Ran social media campaigns and campus events to teach eco-friendly habits, like taking public transport and avoiding single-use plastics.</li>
+        </ul>
+
+        <h3>Why It Matters 🌍</h3>
+        <p>The students’ efforts reduced their campus carbon footprint and sparked a wave of inspiration, motivating other universities to adopt similar green practices. Their project proves that student-led initiatives can create real, lasting environmental impact.</p>
+
+        <p><strong>Takeaway:</strong> If a group of motivated students can transform their campus, imagine what collective action across communities could do for the planet!</p>
+    </div>
+</div>
+
+<script>
+// Tab toggle functionality
+const link = document.querySelector('.topic-link');
+const tab = document.getElementById('studentproject');
+
+link.addEventListener('click', () => {
+    tab.classList.toggle('active');
+});
+</script>
+
+</body>
+</html>   
+</body>
+</html>

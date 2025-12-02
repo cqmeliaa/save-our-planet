@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Celebrate Earth Day - Save Our Planet</title>
+<style>
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: #f6fbf8;
+    color: #203224;
+    margin: 0;
+    padding: 0;
+}
+.container { max-width: 900px; margin: 0 auto; padding: 20px; }
+header { background: #2E8B57; color: white; padding: 20px; text-align: center; }
+header h1 { margin: 0; }
+a.topic-link { color: #2E8B57; text-decoration: none; font-weight: bold; cursor: pointer; }
+a.topic-link:hover { text-decoration: underline; }
+
+/* Tab content */
+.tab-content { display: none; background: white; padding: 15px; border-left: 6px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); margin-top: 15px; line-height: 1.6; }
+.tab-content.active { display: block; }
+h3 { color: #2E8B57; margin-bottom: 10px; }
+p, ul, li { margin-bottom: 10px; }
+ul { padding-left: 20px; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Celebrate Earth Day!</h1>
+</header>
+
+<div class="container">
+    <h2>Click to Learn How to Celebrate</h2>
+    <ul>
+        <li><a class="topic-link" data-tab="celebrate">Take Action for Our Planet</a></li>
+    </ul>
+
+    <div id="celebrate" class="tab-content">
+        <h3>🌎 Celebrate Earth Day – Take Action for Our Planet!</h3>
+        <p>Earth Day is more than just a date on the calendar — it’s a global celebration of nature, life, and the planet we call home. It’s a reminder that small actions can make a big difference. Whether it’s planting a tree, picking up litter, or simply learning more about our environment, everyone can play a part.</p>
+
+        <h3>🌱 Fun Ways People Celebrate</h3>
+        <ul>
+            <li><strong>Plant Trees & Garden:</strong> Give back to nature by planting trees, flowers, or starting a small garden.</li>
+            <li><strong>Clean Up Your Neighborhood:</strong> Beaches, rivers, parks, or streets — every bit of litter you remove helps wildlife and your community.</li>
+            <li><strong>Learn & Teach:</strong> Go on a nature walk, attend a workshop, or share tips about protecting the environment.</li>
+            <li><strong>Get Creative:</strong> Make art, music, or videos about the planet and inspire others to care.</li>
+            <li><strong>Family & Community Fun:</strong> Join festivals, scavenger hunts, or outdoor games with friends and family.</li>
+            <li><strong>Speak Up & Advocate:</strong> Write to leaders, join local events, or spread awareness about environmental issues.</li>
+        </ul>
+
+        <h3>💡 Why It Matters</h3>
+        <p>Earth Day shows us that every action counts. You don’t need to do it all — plant one tree, clean up a small area, or simply tell a friend about Earth Day. Your actions ripple outward and inspire others.</p>
+        <p>The best way to celebrate? Do something meaningful for the planet — and have fun while you’re at it!</p>
+    </div>
+</div>
+
+<script>
+// Tab toggle functionality
+const link = document.querySelector('.topic-link');
+const tab = document.getElementById('celebrate');
+
+link.addEventListener('click', () => {
+    tab.classList.toggle('active');
+});
+</script>
+
+</body>
+</html>

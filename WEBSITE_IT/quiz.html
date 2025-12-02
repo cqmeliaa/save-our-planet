@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sustainability Quiz - Save Our Planet</title>
+<style>
+    body {
+        font-family: "Segoe UI", Roboto, Arial, sans-serif;
+        background: #f6fbf8;
+        color: #203224;
+        margin: 0;
+        padding: 0 20px;
+    }
+    h1 {
+        text-align: center;
+        color: #6B8570;
+        margin-top: 20px;
+    }
+    .question {
+        background: white;
+        border-left: 6px solid #6B8570;
+        padding: 15px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .options label {
+        display: block;
+        margin: 5px 0;
+    }
+    button {
+        background: #6B8570;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+        border-radius: 5px;
+        display: block;
+        margin: 20px auto;
+    }
+    button:hover { background: #5a7160; }
+</style>
+</head>
+<body>
+
+<h1>🌿 Sustainability Quiz – Test Your Knowledge!</h1>
+<form id="quizForm">
+
+<!-- Question 1 -->
+<div class="question">
+    <h2>1. What does IPCC stand for?</h2>
+    <div class="options">
+        <label><input type="radio" name="q1" value="A"> A. Intergovernmental Panel on Climate Change</label>
+        <label><input type="radio" name="q1" value="B"> B. Intergenerational Policy on Climate Change</label>
+        <label><input type="radio" name="q1" value="C"> C. Impact Potential of Climate Change</label>
+        <label><input type="radio" name="q1" value="D"> D. Intergenerational Potential of Changing Climates</label>
+    </div>
+</div>
+
+<!-- Question 2 -->
+<div class="question">
+    <h2>2. What are some ways to cut down on plastic use?</h2>
+    <div class="options">
+        <label><input type="radio" name="q2" value="A"> A. Reduce the use of single-use containers and utensils</label>
+        <label><input type="radio" name="q2" value="B"> B. Buy in bulk where possible</label>
+        <label><input type="radio" name="q2" value="C"> C. Carry your own water bottle</label>
+        <label><input type="radio" name="q2" value="D"> D. All of the above</label>
+    </div>
+</div>
+
+<!-- Question 3 -->
+<div class="question">
+    <h2>3. Ways to reduce AI environmental harm?</h2>
+    <div class="options">
+        <label><input type="radio" name="q3" value="A"> A. Choose smallest possible models</label>
+        <label><input type="radio" name="q3" value="B"> B. Avoid overtraining</label>
+        <label><input type="radio" name="q3" value="C"> C. Use renewable energy sources</label>
+        <label><input type="radio" name="q3" value="D"> D. All of the above</label>
+    </div>
+</div>
+
+<!-- Question 4 -->
+<div class="question">
+    <h2>4. What is climate change?</h2>
+    <div class="options">
+        <label><input type="radio" name="q4" value="A"> A. Short-term fluctuations in temperatures</label>
+        <label><input type="radio" name="q4" value="B"> B. Long-term shifts in weather patterns</label>
+        <label><input type="radio" name="q4" value="C"> C. The varying occurrence of inclement weather events</label>
+        <label><input type="radio" name="q4" value="D"> D. Measurable differences in precipitation rates</label>
+    </div>
+</div>
+
+<!-- Question 5 -->
+<div class="question">
+    <h2>5. What are greenhouse gases (GHGs)?</h2>
+    <div class="options">
+        <label><input type="radio" name="q5" value="A"> A. Gases that escape from greenhouses</label>
+        <label><input type="radio" name="q5" value="B"> B. Gases that break down the ozone layer</label>
+        <label><input type="radio" name="q5" value="C"> C. Gases that trap the sun's heat in the atmosphere</label>
+        <label><input type="radio" name="q5" value="D"> D. Gases that occur naturally to diffuse sunlight</label>
+    </div>
+</div>
+
+<!-- Question 6 -->
+<div class="question">
+    <h2>6. Which best describes global warming?</h2>
+    <div class="options">
+        <label><input type="radio" name="q6" value="A"> A. Collective measurement of global temperatures</label>
+        <label><input type="radio" name="q6" value="B"> B. Warming of temperate zones</label>
+        <label><input type="radio" name="q6" value="C"> C. Increased heating of the planet and driver of climate change</label>
+        <label><input type="radio" name="q6" value="D"> D. Human discussions of temperatures on other planets</label>
+    </div>
+</div>
+
+<!-- Question 7 -->
+<div class="question">
+    <h2>7. How do humans contribute to climate change?</h2>
+    <div class="options">
+        <label><input type="radio" name="q7" value="A"> A. Using gasoline for cars and coal for homes</label>
+        <label><input type="radio" name="q7" value="B"> B. Generating electricity from nonrenewable sources</label>
+        <label><input type="radio" name="q7" value="C"> C. Cutting down forests for buildings</label>
+        <label><input type="radio" name="q7" value="D"> D. All of the above</label>
+    </div>
+</div>
+
+<!-- Question 8 -->
+<div class="question">
+    <h2>8. What are F-gases?</h2>
+    <div class="options">
+        <label><input type="radio" name="q8" value="A"> A. Fluorinated gases</label>
+        <label><input type="radio" name="q8" value="B"> B. Fossil fuel gases</label>
+        <label><input type="radio" name="q8" value="C"> C. Fluorocarbon gases</label>
+        <label><input type="radio" name="q8" value="D"> D. Fluoride gases</label>
+    </div>
+</div>
+
+<!-- Question 9 -->
+<div class="question">
+    <h2>9. How long do greenhouse gases stay in the atmosphere?</h2>
+    <div class="options">
+        <label><input type="radio" name="q9" value="A"> A. 1,000 years</label>
+        <label><input type="radio" name="q9" value="B"> B. 10 years</label>
+        <label><input type="radio" name="q9" value="C"> C. 120 years</label>
+        <label><input type="radio" name="q9" value="D"> D. Up to 50,000 years</label>
+    </div>
+</div>
+
+<!-- Question 10 -->
+<div class="question">
+    <h2>10. Way to address climate change?</h2>
+    <div class="options">
+        <label><input type="radio" name="q10" value="A"> A. Reduce energy use and use renewable energy</label>
+        <label><input type="radio" name="q10" value="B"> B. Reduce meat and dairy consumption</label>
+        <label><input type="radio" name="q10" value="C"> C. Halt deforestation</label>
+        <label><input type="radio" name="q10" value="D"> D. All of the above</label>
+    </div>
+</div>
+
+<!-- Question 11 -->
+<div class="question">
+    <h2>11. True or false: It is no longer possible to avert the worst impacts of climate change.</h2>
+    <div class="options">
+        <label><input type="radio" name="q11" value="A"> A. True</label>
+        <label><input type="radio" name="q11" value="B"> B. False</label>
+    </div>
+</div>
+
+<!-- Question 12 -->
+<div class="question">
+    <h2>12. Why is it important to limit global temperature rise to 1.5°C?</h2>
+    <div class="options">
+        <label><input type="radio" name="q12" value="A"> A. To reverse global warming</label>
+        <label><input type="radio" name="q12" value="B"> B. To protect the ozone layer</label>
+        <label><input type="radio" name="q12" value="C"> C. To avert the worst impacts of climate change</label>
+        <label><input type="radio" name="q12" value="D"> D. Its importance has been overstated</label>
+    </div>
+</div>
+
+<!-- Question 13 -->
+<div class="question">
+    <h2>13. What are Scope 1 emissions?</h2>
+    <div class="options">
+        <label><input type="radio" name="q13" value="A"> A. Indirect emissions from the company’s value chain</label>
+        <label><input type="radio" name="q13" value="B"> B. Avoided emissions outside a company’s operations</label>
+        <label><input type="radio" name="q13" value="C"> C. Indirect emissions from purchased electricity</label>
+        <label><input type="radio" name="q13" value="D"> D. Direct emissions from assets the company owns or controls</label>
+    </div>
+</div>
+
+<!-- Question 14 -->
+<div class="question">
+    <h2>14. What does global warming potential (GWP) measure?</h2>
+    <div class="options">
+        <label><input type="radio" name="q14" value="A"> A. Potency and impact of a greenhouse gas</label>
+        <label><input type="radio" name="q14" value="B"> B. How much warmer the climate would be comparing different compounds</label>
+        <label><input type="radio" name="q14" value="C"> C. Estimate similar to CO₂ equivalent (CO₂e)</label>
+        <label><input type="radio" name="q14" value="D"> D. Predicts climate warming in 5-year increments</label>
+    </div>
+</div>
+
+<!-- Question 15 -->
+<div class="question">
+    <h2>15. Which of the following is a climate change indicator?</h2>
+    <div class="options">
+        <label><input type="radio" name="q15" value="A"> A. Atmospheric carbon dioxide</label>
+        <label><input type="radio" name="q15" value="B"> B. Global mean sea level</label>
+        <label><input type="radio" name="q15" value="C"> C. Ocean heat content</label>
+        <label><input type="radio" name="q15" value="D"> D. All of the above</label>
+    </div>
+</div>
+
+<!-- Question 16 -->
+<div class="question">
+    <h2>16. True or false: Carbon dioxide emissions and greenhouse gas emissions mean the same thing.</h2>
+    <div class="options">
+        <label><input type="radio" name="q16" value="A"> A. True</label>
+        <label><input type="radio" name="q16" value="B"> B. False</label>
+    </div>
+</div>
+
+<!-- Question 17 -->
+<div class="question">
+    <h2>17. What is decarbonization?</h2>
+    <div class="options">
+        <label><input type="radio" name="q17" value="A"> A. Converting CO₂ into fuel</label>
+        <label><input type="radio" name="q17" value="B"> B. Removing carbon from oxygen atoms to reduce CO₂</label>
+        <label><input type="radio" name="q17" value="C"> C. Studying the natural carbon cycle</label>
+        <label><input type="radio" name="q17" value="D"> D. Reducing or eliminating CO₂ emissions from human activities</label>
+    </div>
+</div>
+
+<!-- Question 18 -->
+<div class="question">
+    <h2>18. Which of the following is NOT a renewable energy?</h2>
+    <div class="options">
+        <label><input type="radio" name="q18" value="A"> A. Solar energy</label>
+        <label><input type="radio" name="q18" value="B"> B. Hydroelectricity</label>
+        <label><input type="radio" name="q18" value="C"> C. Nuclear power</label>
+        <label><input type="radio" name="q18" value="D"> D. Geothermal power</label>
+    </div>
+</div>
+
+<!-- Question 19 -->
+<div class="question">
+    <h2>19. Why is it important for data center companies to improve sustainability?</h2>
+    <div class="options">
+        <label><input type="radio" name="q19" value="A"> A. They consume vast amounts of energy</label>
+        <label><input type="radio" name="q19" value="B"> B. They use massive amounts of water</label>
+        <label><input type="radio" name="q19" value="C"> C. They generate electronic and toxic waste</label>
+        <label><input type="radio" name="q19" value="D"> D. All of the above</label>
+    </div>
+</div>
+
+<!-- Question 20 -->
+<div class="question">
+    <h2>20. True or false: AI will solve the climate crisis.</h2>
+    <div class="options">
+        <label><input type="radio" name="q20" value="A"> A. True</label>
+        <label><input type="radio" name="q20" value="B"> B. False</label>
+    </div>
+</div>
+
+<!-- Question 21 -->
+<div class="question">
+    <h2>21. True or false: Cloud computing can provide sustainability benefits.</h2>
+    <div class="options">
+        <label><input type="radio" name="q21" value="A"> A. True</label>
+        <label><input type="radio" name="q21" value="B"> B. False</label>
+    </div>
+</div>
+
+<!-- Question 22 -->
+<div class="question">
+    <h2>22. Which foods cause the most greenhouse gas emissions?</h2>
+    <div class="options">
+        <label><input type="radio" name="q22" value="A"> A. Nuts and legumes</label>
+        <label><input type="radio" name="q22" value="B"> B. Red meat and dairy</label>
+        <label><input type="radio" name="q22" value="C"> C. Fruits and vegetables</label>
+        <label><input type="radio" name="q22" value="D"> D. Rice and grains</label>
+    </div>
+</div>
+
+<!-- Question 23 -->
+<div class="question">
+    <h2>23. How can IT leaders foster sustainability at work?</h2>
+    <div class="options">
+        <label><input type="radio" name="q23" value="A"> A. Reduce office food waste</label>
+        <label><input type="radio" name="q23" value="B"> B. Encourage sustainable commuting</label>
+        <label><input type="radio" name="q23" value="C"> C. Promote digital sustainability best practices</label>
+        <label><input type="radio" name="q23" value="D"> D. All of the above</label>
+    </div>
+</div>
+
+<!-- Question 24 -->
+<div class="question">
+    <h2>24. Which is a way to reduce a digital carbon footprint?</h2>
+    <div class="options">
+        <label><input type="radio" name="q24" value="A"> A. Archive old emails</label>
+        <label><input type="radio" name="q24" value="B"> B. Leave computers on at night</label>
+        <label><input type="radio" name="q24" value="C"> C. Remove unused apps/files</label>
+        <label><input type="radio" name="q24" value="D"> D. Train AI models to improve energy efficiency</label>
+    </div>
+</div>
+
+<!-- Question 25 -->
+<div class="question">
+    <h2>25. One way IT can promote e-waste reduction?</h2>
+    <div class="options">
+        <label><input type="radio" name="q25" value="A"> A. Purchase new equipment annually</label>
+        <label><input type="radio" name="q25" value="B"> B. Partner with IT asset disposal providers</label>
+        <label><input type="radio" name="q25" value="C"> C. Store old devices in storage</label>
+        <label><input type="radio" name="q25" value="D"> D. Format hardware before incineration</label>
+    </div>
+</div>
+
+<button type="button" onclick="submitQuiz()">Submit Quiz</button>
+</form>
+
+<script>
+const answers = {
+    q1:"A", q2:"D", q3:"D", q4:"B", q5:"C", q6:"C", q7:"D", q8:"A", q9:"D", q10:"D",
+    q11:"B", q12:"C", q13:"D", q14:"A", q15:"D", q16:"B", q17:"D", q18:"C", q19:"D", q20:"B",
+    q21:"A", q22:"B", q23:"D", q24:"A", q25:"B"
+};
+
+function submitQuiz() {
+    let score = 0;
+    for (let q in answers) {
+        const selected = document.querySelector(`input[name="${q}"]:checked`);
+        if (selected && selected.value === answers[q]) {
+            score++;
+        }
+    }
+    alert(`You scored ${score} out of 25!`);
+}
+</script>
+
+</body>
+</html>
+
+

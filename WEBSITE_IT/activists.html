@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Environmental Leaders - Save Our Planet</title>
+<style>
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: #f6fbf8;
+    color: #203224;
+    margin: 0;
+    padding: 0;
+}
+.container { max-width: 900px; margin: 0 auto; padding: 20px; }
+header { background: #2E8B57; color: white; padding: 20px; text-align: center; }
+header h1 { margin: 0; }
+a.topic-link { color: #2E8B57; text-decoration: none; font-weight: bold; cursor: pointer; }
+a.topic-link:hover { text-decoration: underline; }
+
+/* Tab content */
+.tab-content { display: none; background: white; padding: 15px; border-left: 6px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); margin-top: 15px; line-height: 1.6; }
+.tab-content.active { display: block; }
+h3 { color: #2E8B57; margin-bottom: 10px; }
+p, ul, li { margin-bottom: 10px; }
+ul { padding-left: 20px; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Environmental Leaders & Organizations</h1>
+</header>
+
+<div class="container">
+    <h2>Click to Learn About Environmental Leaders</h2>
+    <ul>
+        <li><a class="topic-link" data-tab="leaders">🌟 Leaders & Organizations Making a Difference</a></li>
+    </ul>
+
+    <div id="leaders" class="tab-content">
+        <h3>🌟 Environmental Leaders & Organizations Making a Difference</h3>
+        <p>These leaders and groups show how action—big or small—can drive meaningful environmental change.</p>
+
+        <h3>1. Greta Thunberg (Sweden) – Youth Climate Leader 🌱</h3>
+        <p>Greta started her school strike for climate in 2018, sparking the Fridays for Future movement. She has inspired millions of young people worldwide and speaks at global summits, urging world leaders to take urgent action on climate change.</p>
+
+        <h3>2. Tan Sri Dr. Jemilah Mahmood (Malaysia) – Sustainability Advocate 🌏</h3>
+        <p>Known for her humanitarian work, Dr. Jemilah also champions sustainable development in Malaysia. Through the Sunway Centre for Planetary Health, she promotes environmental education and resilience for communities.</p>
+
+        <h3>3. WWF (World Wide Fund for Nature) 🐼</h3>
+        <p>One of the world’s largest conservation organizations, WWF focuses on wildlife protection, deforestation, ocean health, and promoting sustainable living practices across the globe.</p>
+
+        <h3>4. Zero Waste Malaysia (ZWM) ♻️</h3>
+        <p>This non-profit empowers Malaysians to live a zero-waste lifestyle through education, community events, digital tools, and resources that encourage waste reduction and smarter environmental choices.</p>
+
+        <h3>5. The Ocean Cleanup (Founded by Boyan Slat) 🌊</h3>
+        <p>An innovative project tackling plastic pollution in oceans and rivers, The Ocean Cleanup uses technology to remove plastics from waterways and prevent more from entering the seas.</p>
+    </div>
+</div>
+
+<script>
+// Tab toggle functionality
+const link = document.querySelector('.topic-link');
+const tab = document.getElementById('leaders');
+
+link.addEventListener('click', () => {
+    tab.classList.toggle('active');
+});
+</script>
+
+</body>
+</html>
+</body>
+</html>
